@@ -1,13 +1,10 @@
 import { RouterProvider } from "react-router-dom";
 import { router } from "./utils/Router";
-import GrainOverlay from "./assets/SVG/Grain";
-
 function App() {
 
   return (
-    <div className="relative">
+    <div>
         <RouterProvider router={router} />
-        <GrainOverlay/>
     </div>
   )
 }
