@@ -11,13 +11,13 @@ export default {
         "Kay-Pho-Du": ["Kay Pho Du", "serif"]
       },
       backgroundColor: {
-        "main": "#FF4422",
+        "main": "#faf0ca",
         "primary": "#FF4422",
         "secondary": "#FDFDFD",
         "accent": "#C8ED00"
       },
       textColor: {
-        "main-color": "#FDFDFD",
+        "main-color": "#0d3b66",
         "second-color": "#FDFDFD",
         "accent-color": "#C8ED00",
       },

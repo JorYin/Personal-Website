@@ -9,7 +9,3 @@ html {
 body {
   overscroll-behavior-y: none;
 }
-
-::selection {
-  background: #fca311;
-}
