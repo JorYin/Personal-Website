@@ -10,6 +10,28 @@ body {
   overscroll-behavior-y: none;
 }
 
-::selection {
-  background: #fca311;
+.bg-primary {
+  position: relative;
+  isolation: isolate;
+  background-image:
+    linear-gradient(to right, #e0dcca 1px, transparent 1px),
+    linear-gradient(to bottom, #e0dcca 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-primary::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  opacity: 0.24;
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
+
+.bg-primary > * {
+  position: relative;
+  z-index: 1;
 }

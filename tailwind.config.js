@@ -11,18 +11,16 @@ export default {
         "Kay-Pho-Du": ["Kay Pho Du", "serif"]
       },
       backgroundColor: {
-        "main": "#edede9",
-        "primary": "#2b2d42",
-        "secondary": "#afbed7",
-        "accent": "#fca311"
+        "primary": "#f0ebd8",
+        "secondary": "#0d3b66",
       },
       textColor: {
-        "main-color": "#2b2d42",
-        "second-color": "#edede9"
+        "primary": "#0d3b66",
+        "secondary": "#f0ebd8",
       },
       borderColor: {
-        "primary": "#2b2d42",
-        "accent": "#fca311"
+        "primary": "#0d3b66",
+        "secondary": "#f0ebd8"
       }
     },
   },

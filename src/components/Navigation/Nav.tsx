@@ -1,8 +1,8 @@
 const Nav = () => {
-  const navItemStyle = "text-4xl hover:bg-accent duration-300 ease-in-out"
+  const navItemStyle = "text-4xl"
 
   return(
-      <div className="w-full py-4 text-main-color font-Karantina">
+      <div className="w-full py-4 text-primary font-Karantina">
         <div className="max-w-7xl mx-auto">
           <nav className="flex justify-center items-center mx-5">
             <ul className="flex items-center justify-center">
