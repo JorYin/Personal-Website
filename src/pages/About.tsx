@@ -5,9 +5,9 @@ import Nav from "../components/Navigation/Nav";
 const About = () => {
   
   return(
-    <div className="bg-main">
+    <div className="bg-primary">
       <Nav/>
-        <section id="about" className="w-full py-32 text-main-color rounded-t-2xl">
+        <section id="about" className="w-full py-32 text-primary rounded-t-2xl">
           <div className="w-full max-w-7xl mx-auto">
             <div className="relative grid grid-cols-1 md:grid-cols-2 gap-8 mx-5 justify-center items-center">
               <div className="text-left p-4 order-2 md:order-none">

@@ -5,7 +5,7 @@ import Footer from "../components/Sections/Footer"
 const LandingPage = () => {
 
   return(
-    <div className="relative min-h-screen bg-main">
+    <div className="relative min-h-screen bg-primary">
       <div className="relative z-10">
         <Nav />
         <Hero />

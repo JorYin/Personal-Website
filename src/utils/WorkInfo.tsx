@@ -2,30 +2,26 @@ const WorkInfo = [
   {
     Id: 0,
     Company: "John Hancock",
-    Role: "SWE",
-    Description: "",
-    CurrentJob: true,  
+    Role: "Software Engineer",
+    Description: "Starting in July as a GRO Technology Associate!!!",
   },
   {
     Id: 1,
     Company: "John Hancock",
     Role: "SWE Intern",
-    Description: "",
-    CurrentJob: false,  
+    Description: "Mainly worked with legacy workflows for a .NET migration, building Java Spring Boot APIs to ensure data completeness for a quantitative trading portfolio, and built a Copilot Studio AI agent with custom log connectors to help the team trace pipeline failures.",
   },
   {
     Id: 2,
     Company: "CarMax",
     Role: "SWE Intern",
-    Description: "Spent a summer in Dallas building APIs and tools that made it easier (and faster) for engineers and stakeholders to access vehicle generation data.",
-    CurrentJob: false,  
+    Description: "Worked on the Search Foundations team, where I used C#/.NET APIs and automated Azure batch pipelines to launch a new vehicle generations filter—deployed to production and still serving over 500K daily users today!",
   },
   {
     Id: 3,
     Company: "FLIP National",
     Role: "SWE Intern",
-    Description: "Helped redesign and migrate the org’s site, cutting hosting costs to zero and making it easier for first-gen, low-income students to find support.",
-    CurrentJob: false,  
+    Description: "Partnered with a small engineering team to migrate a 1,000+ user platform from WordPress to React and TypeScript on Cloudflare with zero downtime.",
   },
 ];
 
